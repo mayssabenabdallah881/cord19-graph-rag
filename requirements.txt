@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+sentence-transformers
+torch
+torch-geometric
+networkx
+faiss-cpu
+umap-learn
+python-igraph
+leidenalg
+pyvis
+streamlit
+plotly
